@@ -537,6 +537,7 @@ def draw_confetti(c):
         c.fill_rect(x, y, x + size, y + size // 2, col)
 
 
+# Keep the central sleeper visually quiet against the frozen party.
 def render():
     c = Canvas(W, H, WALL)
     draw_background(c)
