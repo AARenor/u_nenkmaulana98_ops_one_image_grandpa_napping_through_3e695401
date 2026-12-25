@@ -305,15 +305,15 @@ def draw_grandpa(c):
     # Cardigan outline
     c.stroke_ellipse(cx, 580, 130, 110, INK, 3)
 
-    # Arms resting on armrests
+    # Arms resting on armrests, kept clear of the family
     # Left arm
-    c.stroke_line(cx - 100, 540, cx - 220, 580, CARDIGAN, 18)
-    c.fill_circle(cx - 230, 585, 16, SKIN)
-    c.stroke_ellipse(cx - 230, 585, 16, 16, INK, 2)
+    c.stroke_line(cx - 100, 540, cx - 185, 575, CARDIGAN, 16)
+    c.fill_circle(cx - 195, 580, 15, SKIN)
+    c.stroke_ellipse(cx - 195, 580, 15, 15, INK, 2)
     # Right arm
-    c.stroke_line(cx + 100, 540, cx + 220, 580, CARDIGAN, 18)
-    c.fill_circle(cx + 230, 585, 16, SKIN)
-    c.stroke_ellipse(cx + 230, 585, 16, 16, INK, 2)
+    c.stroke_line(cx + 100, 540, cx + 185, 575, CARDIGAN, 16)
+    c.fill_circle(cx + 195, 580, 15, SKIN)
+    c.stroke_ellipse(cx + 195, 580, 15, 15, INK, 2)
 
     # Legs in slippers
     c.fill_ellipse(cx - 60, 740, 40, 25, SLIPPER)
